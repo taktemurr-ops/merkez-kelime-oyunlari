@@ -13,144 +13,144 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_cengel_bulmaca:
     git:
       url: https://github.com/taktemurr-ops/oyun-cengel-bulmaca
-      ref: 7c12cf8d5d81d8347b7f704a1748f20882863180
+      ref: a0c68c590b8b594d067b9d30c41190cee2d547ce
   oyun_kare_bulmaca:
     git:
       url: https://github.com/taktemurr-ops/oyun-kare-bulmaca
-      ref: 2bd727c6db0d1ff538a9baad44f4c9d4c5f9451c
+      ref: 6c98a2c4393c01c77afd816618701de643fefe20
   oyun_sifreli_bulmaca:
     git:
       url: https://github.com/taktemurr-ops/oyun-sifreli-bulmaca
-      ref: d797615b99e1c40a9ccb7fe426ab2d298f02c8d7
+      ref: 193ca6f67733d1183d03f194b26d9f2e92278a3a
   oyun_kriptogram:
     git:
       url: https://github.com/taktemurr-ops/oyun-kriptogram
-      ref: 8e8ee9aa03c27c36f336f1f061f997ea7c904e17
+      ref: 6a2b2b00303a835c89eb2c74d2e8cdd581b327f8
   oyun_kelime_sudoku:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-sudoku
-      ref: a64a4025cb027b4fa6536d17879f03c0c33c2f12
+      ref: 36267a3cf829ae8a201f02dc33c7a5d7aa8f5e7b
   oyun_kelime_kafesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-kafesi
-      ref: 891e725cea0b83e600e2e664c87211cb0563eb73
+      ref: d2c62f7592a0fdfe167b6376f043e6004f4ef4fa
   oyun_akrostis:
     git:
       url: https://github.com/taktemurr-ops/oyun-akrostis
-      ref: 0b14cc9b703d8a18ace1204bf2392286101455ce
+      ref: c4947b6ec7cfb72f63676af3189a57171d5d5e6c
   oyun_kelime_avi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-avi
-      ref: 062dd759006f6564cd1538fab3c8d9b1766fa29c
+      ref: 27fb7139065c208241d7673691ac326e165c38f6
   oyun_kelime_turetme:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-turetme
-      ref: 75c641361a82d75a5666106a1c9348404b148a01
+      ref: a2f22e099bb70a16835be9c6ab2acb16b43e1e57
   oyun_kelime_yigini:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-yigini
-      ref: 8116ffdb493eb9a7a0c0e76971bc7b222206e985
+      ref: 39d880bc52f41731e6b3cace6472f0fb484fb2b5
   oyun_petege_harf:
     git:
       url: https://github.com/taktemurr-ops/oyun-petege-harf
-      ref: ccdf6abcb79fa6868204bafe88094f5d0be24974
+      ref: 1dfcce8d769f9eceab9baf9fc31566dcc0544e38
   oyun_harf_izgarasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-harf-izgarasi
-      ref: b388d3fba3d9826b2d25c7174c02c082fb9c0521
+      ref: 40be55542eba5f387762c2f56376521e895f1dff
   oyun_kelime_bloklari:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-bloklari
-      ref: 54a7c748a28c0c5970f9a5e065d52485270d9810
+      ref: be0ef99e52f51b4fe41f044afbb871d9fee2d41c
   oyun_kelime_yapbozu:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-yapbozu
-      ref: d80c81f9f1c4348e8e1e4e7b8301227e32adbf3d
+      ref: 7df859a9f971ff79d96ee2cd1fc0b50a2e26e87d
   oyun_bosluk_doldurma:
     git:
       url: https://github.com/taktemurr-ops/oyun-bosluk-doldurma
-      ref: 352487ce304b844ef6a5532c195fe4996bd2656f
+      ref: 0314001c3b21538c75b4a50d65d01bfeb5090e76
   oyun_5_harfli_kelime_tahmini:
     git:
       url: https://github.com/taktemurr-ops/oyun-5-harfli-kelime-tahmini
-      ref: 06f46758f41b4403015805871d6855226fd5ab17
+      ref: 8cb5da9b71c0c88f6ab666e502b441bae0faa35a
   oyun_adam_asmaca:
     git:
       url: https://github.com/taktemurr-ops/oyun-adam-asmaca
-      ref: 61972367db63696cc6c03dd8e4060de2af01106a
+      ref: 50a6a3f572f7346c4e3f76e4bf9cc58800d18995
   oyun_kelime_merdiveni:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-merdiveni
-      ref: a72494f8de42e901390c655d57bd2e2329571ed7
+      ref: b7d0884186768db7f5b28f5e8606a78fe0f12fad
   oyun_harf_kaydirma:
     git:
       url: https://github.com/taktemurr-ops/oyun-harf-kaydirma
-      ref: 2cb33030e99a5632224e947333e52662beace8a4
+      ref: 45ecdfe01cfc2b48534d5b5f67264910f28ab8a0
   oyun_klavye_hiz_oyunu:
     git:
       url: https://github.com/taktemurr-ops/oyun-klavye-hiz-oyunu
-      ref: 50cf243975cfef42f91655ea9e6d1dc84116720e
+      ref: 328afad41b35392440d70e0ceb31bad80435a9a9
   oyun_dusen_harfler:
     git:
       url: https://github.com/taktemurr-ops/oyun-dusen-harfler
-      ref: 80180fcb9407b5ea609f16cd3fcb51f0134dbd59
+      ref: abb889d035060272d6c930d2ced3475cb6984369
   oyun_ters_kelime_anagram_yarisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-ters-kelime-anagram-yarisi
-      ref: 90ab167d49b791fda6b37492ddcbd1db12f934f1
+      ref: fc88efa5ffb3f4d8ac92cc7e62eb67318225953b
   oyun_es_zit_anlam_eslestirme:
     git:
       url: https://github.com/taktemurr-ops/oyun-es-zit-anlam-eslestirme
-      ref: 7ea99861bc6d77bf1478f04903d9c5f898f4985c
+      ref: 6ffe8b5be052d92c78bf6f121de2713feea2887f
   oyun_kelime_gruplama:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-gruplama
-      ref: 47173c0dd056c80c88e29df25323dd6145f40710
+      ref: 80ebe5def86412ec81578376b8fec06bb01552e9
   oyun_atasozu_ve_deyim_tamamlama:
     git:
       url: https://github.com/taktemurr-ops/oyun-atasozu-ve-deyim-tamamlama
-      ref: 5552629190f9082298efd8402e096203087806bf
+      ref: 39d152fca84e1146cb0e037f2b8a31ab1bd6fb61
   oyun_heceleme_ve_yazim:
     git:
       url: https://github.com/taktemurr-ops/oyun-heceleme-ve-yazim
-      ref: 4a29e34a8047968aa25caa6127411f7d61960d97
+      ref: 8a1a0c7ca6ff57c7b1025620a2ee11b6d2def382
   oyun_kelime_kurma_tahtasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-kurma-tahtasi
-      ref: e5465b1f25c6112355778eecef9908e36c95c94c
+      ref: 2e2e2fd962c9819570759d2c4ba67ae7c2a7507f
   oyun_kelime_duellosu:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-duellosu
-      ref: f06edfb912b47d46160589f45c0dbfbee0ae2501
+      ref: 6b73ccca5c739e84b1ab8afbcc5f8f8d98ed333d
   oyun_kelime_zinciri:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-zinciri
-      ref: 691e9b14e1dadfae06719387762de91a45b39f23
+      ref: 0aa46d301daddc54df42ddde1ad2eca1571fb668
   oyun_harf_ve_sayi_yarisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-harf-ve-sayi-yarisi
-      ref: 67e98b9b0a896d0c7bca3690d99e44c19a62842c
+      ref: 714b60e7e60297e5e42001c51fe99b66fdd46187
   oyun_kelime_tahmini_cesit_paketi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kelime-tahmini-cesit-paketi
-      ref: d0b7adfbc212eb997e83bc0c302272af5dd73cf8
+      ref: aba3a35040efacdd8df6b45419013daffc20388e
   oyun_dort_resim_bir_kelime:
     git:
       url: https://github.com/taktemurr-ops/oyun-dort-resim-bir-kelime
-      ref: 4ae6fc42ad9cc55bbd00865b7e40ecd2f2bad8a4
+      ref: 1b8847d936e8bbe22500d175a8c5227852ccd44e
   oyun_bes_ipucu:
     git:
       url: https://github.com/taktemurr-ops/oyun-bes-ipucu
-      ref: d765e46a50d550ce90248115ecdc095e90cc0fda
+      ref: 4e5f9e0cd84422c451b7eb9b8f855d3b2946c2c8
   oyun_harf_kutusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-harf-kutusu
-      ref: a73d115ef32d8b003d185fdc5b377ea4db8a6cad
+      ref: c90beb43fb3619067771c39f01e1c6bd505d87a7
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -164,11 +164,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   kelime_motoru:
     git:
       url: https://github.com/taktemurr-ops/kelime-motoru
-      ref: 9e6f635eebe133430998126a41d02ada225c0a50
+      ref: 9f3675d12b1f025aed3fd186d9d433dfa71e6e3a
 
 dev_dependencies:
   flutter_test:

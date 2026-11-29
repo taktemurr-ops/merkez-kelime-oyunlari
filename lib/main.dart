@@ -269,7 +269,7 @@ final hubConfig = HubConfig(
           'Tìm và ghép',
           'Hanap at buo',
         ],
-        ids: ['oyun-kelime-avi', 'oyun-kelime-turetme', 'oyun-kelime-yigini', 'oyun-petege-harf', 'oyun-harf-izgarasi', 'oyun-kelime-bloklari', 'oyun-kelime-yapbozu', 'oyun-bosluk-doldurma', 'oyun-harf-kaydirma', 'oyun-harf-kutusu', 'oyun-kelime-avi-tema']),
+        ids: ['oyun-kelime-avi', 'oyun-kelime-turetme', 'oyun-kelime-yigini', 'oyun-petege-harf', 'oyun-harf-izgarasi', 'oyun-kelime-bloklari', 'oyun-kelime-yapbozu', 'oyun-bosluk-doldurma', 'oyun-harf-kaydirma', 'oyun-harf-kutusu', 'oyun-kelime-avi-tema', 'oyun-sozcuk-gezgini']),
     HubSection(
         title: [
           'Tahmin',

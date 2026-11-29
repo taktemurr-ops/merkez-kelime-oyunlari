@@ -1,1 +1,1 @@
-34 kelime oyunu: bulmaca, tahmin, hız ve düello bir arada!
+Çengel bulmaca, kelime avı, beş harf, anagram ve düello: 34 kelime oyunu.

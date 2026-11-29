@@ -1,4 +1,4 @@
-Kelime Oyunları, 34 kelime oyununu stüdyonun kendine özgü tasarımıyla tek uygulamada toplar. Bulmaca ve ızgaralar, bul ve kur, tahmin, hız, anlam ve rakibe karşı oyunlar; her oyunun ilerlemesi, görevleri ve başarımları ayrıdır. Kelimeler 18 dilde açık lisanslı listelerden gelir; ipuçlu oyunlar Türkçe ve İngilizce oynanır.
+Kelime Oyunları 34 oyunu bir araya getiriyor: çengel ve kare bulmaca, kriptogram, kelime avı ve harf çarkı, beş harfli tahmin, hızlı klavye ve anagram yarışı, atasözü tamamlama ve dörtlü gruplar, rakibe karşı kelime tahtası ve düello. Kelimeler 18 dilde açık lisanslı listelerden gelir; ipuçlu oyunlar Türkçe ve İngilizce oynanır. Her oyunun ilerlemesi, görevleri ve başarımları ayrıdır.
 
 • Bulmaca ve ızgara: Çengel Bulmaca, Kare Bulmaca, Şifreli Bulmaca, Kriptogram, Kelime Sudoku, Kelime Kafesi, Akrostiş
 • Bul ve kur: Kelime Avı, Harf Çarkı, Kelime Yığını, Harf Peteği, Harf Izgarası, Kelime Blokları, Kelime Yapbozu, Eksik Harfler, Harf Kutusu, Tema Avı
@@ -8,13 +8,13 @@ Kelime Oyunları, 34 kelime oyununu stüdyonun kendine özgü tasarımıyla tek 
 • Rakibe karşı: Kelime Tahtası, Kelime Düellosu, Kelime Zinciri, Harf ve Sayı Yarışı
 
 Öne çıkanlar
-• Oyun başına 100.000 bölüm; kelimeler 18 dilde açık lisanslı listelerden gelir ve uygunsuz sözcükler süzülür. Oyunun dili arayüzden ayrı seçilebilir.
-• On zorluk basamağı: ilk bölümlerde rahat, ileride ustalara göre.
-• İpuçları: harf açma, yanlış seçeneği eleme ve sıradaki kelimeyi gösterme.
-• Günlük ve haftalık bölümler, görevler, başarımlar ve 33 dil.
-• İnternetsiz oynanır; telefon, tablet ve webde çalışır.
-• Kumar, bahis veya 18+ içerik yoktur; tüm yaşlar için uygundur.
-• 🧩 Günün Bulmacası: Herkes bugün aynı bulmacayı çözüyor. Sen ne kadar hızlısın? 🔥 · Günün sıralaması · Sonucu paylaş
-• 🏆 Aile Turnuvası: Tek cihazda 2–8 kişi, sırayla oynayın!
+• Oyun başına 100.000 bölüm. Uygunsuz sözcükler listelerden ayıklanır; oyunun dilini arayüz dilinden ayrı seçebilirsin.
+• On zorluk basamağı; ilk bölümler ısınma niteliğinde.
+• İpuçları: harf aç, yanlış seçeneği ele ya da sıradaki kelimeyi gör.
+• Günün Bulmacası: o gün herkes aynı bulmacayı çözer; günün sıralamasında süreni görüp sonucunu paylaşabilirsin.
+• Aile Turnuvası: tek cihazda 2–8 kişi sırayla oynar.
+• Günlük ve haftalık bölümler, görevler, başarımlar; arayüz 33 dilde.
+• İnternetsiz; telefon, tablet ve web.
+• Kumar, bahis ya da 18+ içerik yok; her yaşa uygun.
 
-Satın alımlar (ör. reklamsız) uygulamadaki tüm oyunlarda geçerlidir.
+Reklamsız gibi satın alımlar uygulamadaki bütün oyunlarda geçerlidir.

@@ -1,4 +1,4 @@
-Word Games brings 34 word games together in one app with our own original design. Grids and crosswords, find and build, guessing, speed, meaning and rival games; every game keeps its own progress, missions and achievements. Words come from open-licensed lists in 18 languages; clue-based games are played in English and Turkish.
+Word Games brings together 34 games: crosswords and word squares, cryptograms, word search and letter wheels, five-letter guessing, typing and anagram races, proverb completion and groups of four, plus a word board and duels against a rival. Words come from openly licensed lists in 18 languages; clue-based games are played in Turkish and English. Every game keeps its own progress, missions and achievements.
 
 • Grids and crosswords: Crossword, Arrow Puzzle, Codeword, Cryptogram, Word Sudoku, Word Square, Acrostic
 • Find and build: Word Hunt, Letter Wheel, Word Heap, Letter Hive, Letter Grid, Word Blocks, Word Pieces, Missing Letters, Letter Box, Theme Hunt
@@ -8,13 +8,13 @@ Word Games brings 34 word games together in one app with our own original design
 • Against a rival: Word Board, Word Duel, Word Chain, Words & Sums
 
 Highlights
-• 100,000 levels per game; words come from open-licensed lists in 18 languages with inappropriate words filtered out. The word language can be chosen separately from the app language.
-• Ten difficulty steps: relaxed early levels, expert challenges later.
-• Hints reveal letters, remove wrong options or show the next word.
-• Daily and weekly levels, missions, achievements and 33 languages.
-• Plays offline on phones, tablets and the web.
-• No gambling, betting or 18+ content; suitable for all ages.
-• 🧩 Puzzle of the Day: Everyone gets the same puzzle today. How fast are you? 🔥 · Today's leaderboard · Share result
-• 🏆 Family Tournament: 2–8 players on one device, take turns!
+• 100,000 levels per game. Offensive words are filtered out, and the game language can differ from the interface language.
+• Ten difficulty steps; the first levels are a warm-up.
+• Hints: reveal a letter, remove a wrong option or show the next word.
+• Puzzle of the Day: everyone gets the same puzzle each day; compare your time on the daily leaderboard and share the result.
+• Family Tournament: 2–8 players take turns on one device.
+• Daily and weekly levels, missions and achievements; interface in 33 languages.
+• Offline on phones, tablets and the web.
+• No gambling, betting or 18+ content; fine for all ages.
 
-Purchases (such as removing ads) apply to every game in the app.
+Purchases such as ad removal cover every game in the app.

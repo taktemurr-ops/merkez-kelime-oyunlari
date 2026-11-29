@@ -1,7 +1,7 @@
-Kelime Oyunları 34 oyunu bir araya getiriyor: çengel ve kare bulmaca, kriptogram, kelime avı ve harf çarkı, beş harfli tahmin, hızlı klavye ve anagram yarışı, atasözü tamamlama ve dörtlü gruplar, rakibe karşı kelime tahtası ve düello. Kelimeler 18 dilde açık lisanslı listelerden gelir; ipuçlu oyunlar Türkçe ve İngilizce oynanır. Her oyunun ilerlemesi, görevleri ve başarımları ayrıdır.
+Kelime Oyunları 35 oyunu bir araya getiriyor: çengel ve kare bulmaca, kriptogram, kelime avı ve harf çarkı, beş harfli tahmin, hızlı klavye ve anagram yarışı, atasözü tamamlama ve dörtlü gruplar, rakibe karşı kelime tahtası ve düello. Kelimeler 18 dilde açık lisanslı listelerden gelir; ipuçlu oyunlar Türkçe ve İngilizce oynanır. Her oyunun ilerlemesi, görevleri ve başarımları ayrıdır.
 
 • Bulmaca ve ızgara: Çengel Bulmaca, Kare Bulmaca, Şifreli Bulmaca, Kriptogram, Kelime Sudoku, Kelime Kafesi, Akrostiş
-• Bul ve kur: Kelime Avı, Harf Çarkı, Kelime Yığını, Harf Peteği, Harf Izgarası, Kelime Blokları, Kelime Yapbozu, Eksik Harfler, Harf Kutusu, Tema Avı
+• Bul ve kur: Kelime Avı, Harf Çarkı, Kelime Yığını, Harf Peteği, Harf Izgarası, Kelime Blokları, Kelime Yapbozu, Eksik Harfler, Harf Kutusu, Tema Avı, Sözcük Gezgini
 • Tahmin: Beş Harf, Kelime Tahmini Paketi (8), Yaprak Tahmini, Kelime Merdiveni, Harf Kaydırma, Dört Resim Bir Kelime
 • Hız ve refleks: Hızlı Klavye, Düşen Harfler, Anagram Yarışı
 • Anlam ve dil: Eş ve Zıt, Dörtlü Gruplar, Atasözü Tamamla, Doğru Yazım, Beş İpucu

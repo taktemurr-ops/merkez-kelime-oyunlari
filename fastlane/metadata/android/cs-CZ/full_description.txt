@@ -1,7 +1,7 @@
-Slovní hry spojuje 34 slovních her v jedné aplikaci s vlastním designem. Mřížky a křížovky, hledání a skládání, hádání, rychlost, význam a souboje; každá hra má vlastní postup, mise a úspěchy. Slova pocházejí z otevřeně licencovaných seznamů v 18 jazycích; hry s nápovědami jsou anglicky a turecky.
+Slovní hry spojuje 35 slovních her v jedné aplikaci s vlastním designem. Mřížky a křížovky, hledání a skládání, hádání, rychlost, význam a souboje; každá hra má vlastní postup, mise a úspěchy. Slova pocházejí z otevřeně licencovaných seznamů v 18 jazycích; hry s nápovědami jsou anglicky a turecky.
 
 • Mřížky a křížovky: Křížovka, Švédská křížovka, Šifrovaná křížovka, Kryptogram, Slovní sudoku, Slovní čtverec, Akrostich
-• Hledej a skládej: Lov slov, Kolo písmen, Hromada slov, Písmenný úl, Mřížka písmen, Slovní bloky, Kousky slov, Chybějící písmena, Písmenková krabice, Hon na téma
+• Hledej a skládej: Lov slov, Kolo písmen, Hromada slov, Písmenný úl, Mřížka písmen, Slovní bloky, Kousky slov, Chybějící písmena, Písmenková krabice, Hon na téma, Cestovatel Slov
 • Hádání: Pět písmen, Sbírka Hádej slovo (8), Hádej s okvětím, Slovní žebřík, Posuvná písmena, Čtyři obrázky jedno slovo
 • Rychlost a reflexy: Rychlé psaní, Padající písmena, Závod anagramů
 • Význam a jazyk: Stejné a Opačné, Čtveřice, Doplň přísloví, Piš správně, Pět vodítek

@@ -47,5 +47,6 @@ Menüdeki **Aile Turnuvası** (Parti ve Aile merkezinde ana sayfada da): aynı c
 | Beş İpucu | [oyun-bes-ipucu](https://github.com/taktemurr-ops/oyun-bes-ipucu) |
 | Harf Kutusu | [oyun-harf-kutusu](https://github.com/taktemurr-ops/oyun-harf-kutusu) |
 | Tema Avı | [oyun-kelime-avi](https://github.com/taktemurr-ops/oyun-kelime-avi) (kip) |
+| Sözcük Gezgini | [oyun-sozcuk-gezgini](https://github.com/taktemurr-ops/oyun-sozcuk-gezgini) |
 
 Test APK: https://github.com/taktemurr-ops/merkez-kelime-oyunlari/releases/download/test/merkez-kelime-oyunlari.apk

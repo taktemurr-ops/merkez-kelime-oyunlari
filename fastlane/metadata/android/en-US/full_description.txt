@@ -1,7 +1,7 @@
-Word Games brings together 34 games: crosswords and word squares, cryptograms, word search and letter wheels, five-letter guessing, typing and anagram races, proverb completion and groups of four, plus a word board and duels against a rival. Words come from openly licensed lists in 18 languages; clue-based games are played in Turkish and English. Every game keeps its own progress, missions and achievements.
+Word Games brings together 35 games: crosswords and word squares, cryptograms, word search and letter wheels, five-letter guessing, typing and anagram races, proverb completion and groups of four, plus a word board and duels against a rival. Words come from openly licensed lists in 18 languages; clue-based games are played in Turkish and English. Every game keeps its own progress, missions and achievements.
 
 • Grids and crosswords: Crossword, Arrow Puzzle, Codeword, Cryptogram, Word Sudoku, Word Square, Acrostic
-• Find and build: Word Hunt, Letter Wheel, Word Heap, Letter Hive, Letter Grid, Word Blocks, Word Pieces, Missing Letters, Letter Box, Theme Hunt
+• Find and build: Word Hunt, Letter Wheel, Word Heap, Letter Hive, Letter Grid, Word Blocks, Word Pieces, Missing Letters, Letter Box, Theme Hunt, Word Voyager
 • Guessing: Five Letters, Word Guess Collection (8), Petal Guess, Word Ladder, Letter Slide, Four Pictures One Word
 • Speed and reflex: Speed Typing, Falling Letters, Anagram Race
 • Meaning and language: Same & Opposite, Four Groups, Proverb Fill, Spell It Right, Five Clues

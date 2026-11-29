@@ -32,6 +32,7 @@ import 'package:oyun_klavye_hiz_oyunu/oyun_klavye_hiz_oyunu.dart';
 import 'package:oyun_kriptogram/oyun_kriptogram.dart';
 import 'package:oyun_petege_harf/oyun_petege_harf.dart';
 import 'package:oyun_sifreli_bulmaca/oyun_sifreli_bulmaca.dart';
+import 'package:oyun_sozcuk_gezgini/oyun_sozcuk_gezgini.dart';
 import 'package:oyun_ters_kelime_anagram_yarisi/oyun_ters_kelime_anagram_yarisi.dart';
 import 'package:studio_core/app/approved_hub.dart';
 import 'package:studio_core/app/hub.dart';
@@ -151,10 +152,12 @@ final hubConfig = HubConfig(
     besIpucuConfig,
     harfKutusuConfig,
     temaAviConfig,
+    sozcukGezginiConfig,
   ],
   starters: ['oyun-5-harfli-kelime-tahmini', 'oyun-kelime-avi', 'oyun-kelime-turetme'],
   groups: [kelimeTahminiGroup],
   covers: const {
+    'oyun-sozcuk-gezgini': GameCover('ek6wordtrip'),
     'oyun-5-harfli-kelime-tahmini': GameCover('guessrows', label: 'HARFL'),
     'oyun-adam-asmaca': GameCover('petal', label: 'CICEK'),
     'oyun-akrostis': GameCover('acrostc', label: 'KALEM'),
@@ -266,7 +269,7 @@ final hubConfig = HubConfig(
           'Tìm và ghép',
           'Hanap at buo',
         ],
-        ids: ['oyun-kelime-avi', 'oyun-kelime-turetme', 'oyun-kelime-yigini', 'oyun-petege-harf', 'oyun-harf-izgarasi', 'oyun-kelime-bloklari', 'oyun-kelime-yapbozu', 'oyun-bosluk-doldurma', 'oyun-harf-kaydirma', 'oyun-harf-kutusu', 'oyun-kelime-avi-tema']),
+        ids: ['oyun-kelime-avi', 'oyun-kelime-turetme', 'oyun-kelime-yigini', 'oyun-petege-harf', 'oyun-harf-izgarasi', 'oyun-kelime-bloklari', 'oyun-kelime-yapbozu', 'oyun-bosluk-doldurma', 'oyun-harf-kaydirma', 'oyun-harf-kutusu', 'oyun-kelime-avi-tema', 'oyun-sozcuk-gezgini']),
     HubSection(
         title: [
           'Tahmin',

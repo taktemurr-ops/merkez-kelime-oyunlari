@@ -151,6 +151,10 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/oyun-harf-kutusu
       ref: c90beb43fb3619067771c39f01e1c6bd505d87a7
+  oyun_sozcuk_gezgini:
+    git:
+      url: https://github.com/taktemurr-ops/oyun-sozcuk-gezgini
+      ref: af5117a4edfcce6a2d3c567552f4d66db5b8c3be
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -168,7 +172,7 @@ dependency_overrides:
   kelime_motoru:
     git:
       url: https://github.com/taktemurr-ops/kelime-motoru
-      ref: 9f3675d12b1f025aed3fd186d9d433dfa71e6e3a
+      ref: 06a8a6d185fb53eb1631bec9494d975a32a8d849
 
 dev_dependencies:
   flutter_test:

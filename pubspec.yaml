@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 728616db1e4df68dce74b427432749d8ad21d2d4
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_cengel_bulmaca:
     git:
@@ -164,11 +164,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 728616db1e4df68dce74b427432749d8ad21d2d4
   kelime_motoru:
     git:
       url: https://github.com/taktemurr-ops/kelime-motoru
-      ref: 9f3675d12b1f025aed3fd186d9d433dfa71e6e3a
+      ref: 64565e9f0e78766529271d282f73317f853d23b0
 
 dev_dependencies:
   flutter_test:

@@ -250,7 +250,8 @@ void main() {
         (double sz) => RdArt(cover: cfg.coverFor(g.gameId), color: g.seedColor, icon: g.icon, size: sz, radius: sz * 0.18),
     ];
     // Oyun ekranı öğretici penceresiz ve görselin dilinde açılsın.
-    final states = [for (final g in games.take(8)) (await tester.runAsync(() => s.stateFor(g)))!];
+    // Kabuğun öne çıkardığı oyun bu listede olmayabilir: bütün oyunlar hazırlanır.
+    final states = [for (final g in cfg.allGames) (await tester.runAsync(() => s.stateFor(g)))!];
     for (final st in states) {
       st.save.stats['tutorial_seen'] = 1;
     }
